@@ -1,9 +1,11 @@
 import os
 
-with open(r'c:\Users\rahul\safety-intelligence-dashboard\src\style.css', 'r', encoding='utf-8') as f:
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+with open(os.path.join(BASE_DIR, 'src', 'style.css'), 'r', encoding='utf-8') as f:
     css = f.read()
 
-with open(r'c:\Users\rahul\safety-intelligence-dashboard\src\app.jsx', 'r', encoding='utf-8') as f:
+with open(os.path.join(BASE_DIR, 'src', 'app.jsx'), 'r', encoding='utf-8') as f:
     js = f.read()
 
 template = """<!DOCTYPE html>
@@ -97,7 +99,7 @@ template = """<!DOCTYPE html>
 
 html = template.replace('/* CSS_PLACEHOLDER */', css).replace('/* JS_PLACEHOLDER */', js)
 
-with open(r'c:\Users\rahul\safety-intelligence-dashboard\index.html', 'w', encoding='utf-8') as f:
+with open(os.path.join(BASE_DIR, 'index.html'), 'w', encoding='utf-8') as f:
     f.write(html)
 
 print("SUCCESS: index.html generated with inlined CSS, GSAP, and React application!")

@@ -3,6 +3,14 @@
 > **From isolated reports to connected SIF intelligence. From reaction to prevention.**  
 > *AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in Industrial Unsafe-Act / Unsafe-Condition and Near-Miss Reports.*
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-sifx.vercel.app-6bc8ff?style=for-the-badge&logo=vercel&logoColor=white)](https://sifx.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-React%2018%20%7C%20Tailwind%20CSS%20%7C%20GSAP-38BDF8?style=for-the-badge)](https://sifx.vercel.app/)
+[![Architecture](https://img.shields.io/badge/Architecture-Spatial%20HUD%20%7C%20Canvas%20Engine-10B981?style=for-the-badge)](https://sifx.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/harshithpongubala/SIF-X)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+🔗 **Live Application Demo:** [https://sifx.vercel.app/](https://sifx.vercel.app/)
+
 ---
 
 ## 🎯 Executive Overview
@@ -68,6 +76,7 @@ SIF-X is built using a clean, portable single-page architecture:
 ## 📁 Repository Structure
 
 ```
+SIF-X/
 ├── index.html                  # Standalone deployable SIF-X application entry point
 ├── build.py                    # Concatenation & build script (src/ -> index.html)
 ├── serve.py                    # Lightweight Python HTTP server for local hosting
@@ -75,52 +84,72 @@ SIF-X is built using a clean, portable single-page architecture:
 ├── launch_dashboard.vbs        # Background launcher script
 ├── start_server.vbs            # Background server runner
 ├── stop_server.bat             # Process terminator for local server
-├── memory.md                   # Comprehensive architectural specifications
 ├── assets/                     # Industrial camera feeds, backgrounds, and media
 │   ├── cam-03-worker-walkway.jpg
 │   ├── cam-04-bay-b.png
 │   ├── cam-07-pump-station-b.jpg
-│   ├── cam-07-pump-station-b-empty.jpg
-│   ├── cam-07-pump-station-b-safe.jpg
 │   ├── cam-11-pump-seal.jpg
 │   ├── cam-16-restricted-gate.jpg
-│   ├── factory_bg.jpg
-│   └── ... (CCTV sample videos)
+│   └── factory_bg.jpg
 ├── components/                 # Component UI templates
 │   └── ui/
 │       ├── demo.tsx
 │       ├── immersive-full-screen-nav.tsx
-│       ├── immersive-nav-demo.tsx
 │       └── magnetic-cursor.tsx
-└── src/                        # Modular source code
-    ├── app.jsx                 # Complete React application & component tree
-    └── style.css               # Design tokens, keyframe animations, glassmorphism
+├── src/                        # Modular source code
+│   ├── app.jsx                 # Complete React application & component tree
+│   └── style.css               # Design tokens, keyframe animations, glassmorphism
+└── README.md                   # Project documentation
 ```
 
 ---
 
-## 🚀 Getting Started
+## 🛠️ Getting Started
 
-### Option 1: Direct File Open
-Double-click `index.html` to open directly in any modern web browser (Chrome, Edge, Firefox, Safari).
+### Prerequisites
+- Python 3.8+ (for local HTTP serving) **OR** any standard web browser
+- Any modern web browser (Chrome, Edge, Firefox, Safari)
 
-### Option 2: Local Python Server (Recommended)
-Run the included lightweight HTTP server:
+---
 
-```bash
-python serve.py
-```
+### 🌐 Live Online Demo (No Installation Required)
 
-Then open `http://localhost:8080` in your browser.
+Experience the live operational safety command center directly on Vercel:  
+👉 **[https://sifx.vercel.app/](https://sifx.vercel.app/)**
 
-### Option 3: Windows One-Click Launcher
+---
+
+### Method 1: Local Python Server (Recommended)
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/harshithpongubala/SIF-X.git
+   cd SIF-X
+   ```
+
+2. **Run the local HTTP server:**
+   ```bash
+   python serve.py
+   ```
+
+3. Open your browser at:
+   👉 **`http://localhost:8080`**
+
+---
+
+### Method 2: Direct File Open
+Open `index.html` directly in any modern web browser without running a server.
+
+---
+
+### Method 3: Windows One-Click Launcher
 Double-click `launch_dashboard.bat` to automatically spin up the server and open the browser.
 
 ---
 
 ## 🔐 Demo Credentials
 
-When opening the dashboard authentication gateway:
+When accessing the dashboard authentication gateway:
 - **Username**: `admin`
 - **Password**: `admin`
 
